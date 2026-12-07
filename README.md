@@ -6,8 +6,8 @@
 
 Entry for the [Quantum One-Liner Sprint](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676) bounty on make.fun.
 
-`main.ts` writes one line to `/output/entry.txt` (103 chars, inside the 1–280 gate):
+`main.ts` writes one line to `/output/entry.txt` (132 chars, inside the 1–280 gate):
 
-> I ran the numbers: your Bitcoin is both safe and stolen — then I measured it, and now it's just stolen.
+> I put your private key in a superposition: it both exists and doesn't, which is why your wallet opens for the cat and never for you.
 
-One idea only: superposition as a custody report — before measurement the coins are safe AND stolen; measuring collapses the wave function onto the bad outcome. First-person quantum voice, punchline in the final clause.
+One idea only: Schrödinger's private key — the key both exists and doesn't until observed, so the wallet opens for the cat and never for the owner. First-person quantum voice, punchline in the final clause. v2: new mechanism, not a reword of v1's measurement-collapse custody report.
